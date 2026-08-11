@@ -32,8 +32,8 @@ export const personalInfo: PersonalInfo = {
   email: 'shaikhsaifuddin0703@gmail.com',
   githubUrl: 'https://github.com/saiff07',
   linkedinUrl: 'https://www.linkedin.com/in/saifuddin-shaikh/',
-  resumeUrl: '/resume.pdf',
-  availabilityStatus: 'Backend Developer @ Fancall Pvt. Ltd. · Open for Opportunities',
+  resumeUrl: '/public/Saif_CV_Backend.pdf',
+  availabilityStatus: 'Backend Developer · Open for Opportunities',
   capabilities: [
     {
       title: 'Backend Engineering',
